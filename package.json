@@ -1,0 +1,30 @@
+{
+  "name": "vyaparvoice-fresh",
+  "private": true,
+  "version": "0.4.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "server": "node server/index.js",
+    "test": "node --test",
+    "test:accounting": "node --test server/tests/*.test.js"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "latest",
+    "vite": "latest",
+    "typescript": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "lucide-react": "latest",
+    "express": "latest",
+    "cors": "latest",
+    "dotenv": "latest",
+    "@supabase/supabase-js": "latest"
+  },
+  "devDependencies": {},
+  "engines": {
+    "node": ">=20.19.0"
+  }
+}
